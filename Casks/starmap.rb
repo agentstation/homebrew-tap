@@ -9,22 +9,22 @@ cask "starmap" do
     end
   end
 
-  version "0.17.4"
+  version "0.17.5"
 
   on_macos do
     on_arm do
-      sha256 "f55e98e0f13656331f6999406e5d1b5bef9044f22da143ef1333f37936a7a4bf"
+      sha256 "39201612180958c54456e5c7bcb9e98ef7bf57a4b81e4f50d1d01a81c0c2bbf2"
       url "https://github.com/agentstation/starmap/releases/download/v#{version}/starmap_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "8b5e794245bad4eaded05d91a77011ba893a4acd53b92340e45eb46f750c36aa"
+      sha256 "d9130dd92f8273b623645d7197add3d3416a177f0caae1ea96660c5c25784070"
       url "https://github.com/agentstation/starmap/releases/download/v#{version}/starmap_#{version}_linux_x86_64.tar.gz"
     end
     on_arm do
-      sha256 "e357587c47c51501dacaf6a5c84b0528e4e8b3d61e78e0905a7a1cf36c34d570"
+      sha256 "c0a8ca52c57e22110debd47f40a6775fc379fd4a71e4d2590df43a69f82cabe4"
       url "https://github.com/agentstation/starmap/releases/download/v#{version}/starmap_#{version}_linux_arm64.tar.gz"
     end
   end
